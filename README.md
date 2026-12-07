@@ -1,101 +1,135 @@
-# Hey there! 👋 I'm Mennatullah Ayman
+# <img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> Hey, nice to see you!
 
-### Software Developer | Full-Stack .NET | React & Angular
+<p align="left">
+<a href="https://www.linkedin.com/in/menna-ayman-35459a267/" target="_blank">
+<img height="30" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white">
+</a>&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="mailto:mennaayman200004@gmail.com" target="_blank">
+<img height="30" src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white">
+</a>&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/mennaayman20" target="_blank">
+<img height="30" src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white">
+</a>
+</p>
 
-I'm a Software Developer passionate about building modern, scalable web applications and turning ideas into real-world solutions. 🚀
+<br>
 
-I enjoy exploring new technologies, solving problems, and continuously improving my skills across frontend and backend development.
+Hi, I'm **Mennatullah Ayman**, a Software Developer 👩🏻‍💻 from Egypt.
 
-🎓 **Computer Science Graduate** from Nahda University (GPA: 3.49).
+I'm a Computer Science graduate passionate about building modern web applications and solving real-world problems through technology.
 
-💻 **Currently developing my skills in .NET Backend Development** through Route Academy.
+I have experience in Frontend Development using **React, Angular, TypeScript, and JavaScript**, and I'm currently expanding my skills in **Backend Development with .NET**.
 
-🚀 **ITI Intensive Code Camp** – Full-Stack Web & Generative AI Development using .NET.
+I'm always curious about learning new technologies, exploring innovative ideas, and building applications that make a difference.
 
----
+<br>
 
-### 💫 About Me
+<img align="right" alt="Coding GIF" width="350" src="https://media.giphy.com/media/3ohzdKvLT1DxFxhZAI/giphy.gif" />
 
-- 🔭 Worked on building a **Workspace Management System** using Angular.
-- 🌱 Currently deepening my knowledge of **C#, ASP.NET Core Web API, Entity Framework Core, and Clean Architecture**.
-- ⚛️ Experienced in building responsive web applications using **React and Angular**.
-- 🤖 Interested in **Artificial Intelligence, Generative AI, and AI-powered applications**.
-- 🧠 Passionate about problem-solving, continuous learning, and writing clean, maintainable code.
-- 🎯 Always excited to explore new challenges and turn creative ideas into impactful projects.
+- 🎓 Computer Science Graduate from Nahda University.
+- 💻 Frontend Developer experienced with React and Angular.
+- 🌱 Currently learning **C#, ASP.NET Core Web API, Entity Framework Core, and Clean Architecture**.
+- 🚀 Accepted into **ITI Intensive Code Camp – Full-Stack Web & Generative AI Development using .NET**.
+- 🔭 Worked on real-world projects including an AI-powered recruitment platform and a Workspace Management System.
+- 🤖 Interested in Artificial Intelligence, Generative AI, and building AI-powered applications.
+- 🧠 Passionate about problem-solving, continuous learning, and clean code.
+- 📫 Reach me at: [mennaayman200004@gmail.com](mailto:mennaayman200004@gmail.com)
+- 🔗 LinkedIn: [Mennatullah Ayman](https://www.linkedin.com/in/menna-ayman-35459a267/)
+
+<br>
+
+<p align="left">
+<img src="https://komarev.com/ghpvc/?username=mennaayman20&label=Profile%20Views&color=0e75b6&style=flat" alt="mennaayman20" />
+</p>
+
+<br>
+
+**Languages and Tools:**
+
+<br>
+
+**Frontend Development**
+
+<code><img height="25" src="https://raw.githubusercontent.com/github/explore/refs/heads/main/topics/html/html.png" alt="HTML5"></code>
+<code><img height="25" src="https://raw.githubusercontent.com/github/explore/refs/heads/main/topics/css/css.png" alt="CSS3"></code>
+<code><img height="25" src="https://raw.githubusercontent.com/github/explore/refs/heads/main/topics/javascript/javascript.png" alt="JavaScript"></code>
+<code><img height="25" src="https://raw.githubusercontent.com/github/explore/refs/heads/main/topics/typescript/typescript.png" alt="TypeScript"></code>
+<code><img height="25" src="https://raw.githubusercontent.com/github/explore/refs/heads/main/topics/react/react.png" alt="React"></code>
+<code><img height="25" src="https://raw.githubusercontent.com/github/explore/refs/heads/main/topics/angular/angular.png" alt="Angular"></code>
+<code><img height="25" src="https://raw.githubusercontent.com/github/explore/refs/heads/main/topics/tailwind/tailwind.png" alt="Tailwind CSS"></code>
+<code><img height="25" src="https://raw.githubusercontent.com/github/explore/refs/heads/main/topics/bootstrap/bootstrap.png" alt="Bootstrap"></code>
+
+<br>
+
+**Backend Development**
+
+<code><img height="25" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#"></code>
+<code><img height="25" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original.svg" alt=".NET"></code>
+
+<br>
+
+**Database & Tools**
+
+<code><img height="25" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="SQL Server"></code>
+<code><img height="25" src="https://raw.githubusercontent.com/github/explore/refs/heads/main/topics/git/git.png" alt="Git"></code>
+<code><img height="25" src="https://raw.githubusercontent.com/github/explore/refs/heads/main/topics/github/github.png" alt="GitHub"></code>
+<code><img height="25" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg" alt="Postman"></code>
+<code><img height="25" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="VS Code"></code>
+
+<br>
 
 ---
 
 ### 🚀 Featured Projects
 
-**1. Upply – AI-Powered Intelligent Recruitment Platform**
+<p align="left">
+<a href="https://www.upply.tech" target="_blank">
+<img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=mennaayman20&repo=upply&theme=dracula" />
+</a>
+</p>
 
-An AI-powered recruitment platform designed to connect job seekers with relevant opportunities.
+**Upply – AI-Powered Intelligent Recruitment Platform**
 
-- Developed a responsive frontend using React, TypeScript, and Tailwind CSS.
+- Developed a responsive frontend using React and TypeScript.
 - Integrated RESTful APIs using TanStack Query.
-- Implemented AI chatbot and resume autofill features with Framer Motion.
+- Implemented AI chatbot and resume autofill features.
+- Built an intelligent recruitment experience connecting job seekers with opportunities.
 
-🔗 [Explore Upply](https://www.upply.tech)
+**Workspace Management System**
 
-**2. Workspace Management System**
-
-A comprehensive platform for managing co-working spaces and bookings.
-
-- Built using Angular Standalone Components and Signals.
+- Developed using Angular Standalone Components and Signals.
 - Implemented real-time session timers and interactive floor overviews.
-- Developed booking, POS, and flexible pricing interfaces.
+- Built booking, POS, and flexible pricing interfaces.
 - Supported Arabic/English layouts (RTL/LTR).
 
-**3. E-Commerce Web Application**
+**E-Commerce Web Application**
 
 - Built a secure SPA with JWT authentication.
-- Implemented full CRUD operations for product management.
-- Added dynamic filtering, sorting, and search functionality.
+- Implemented product CRUD operations.
+- Added dynamic filtering, sorting, and searching.
 
 ---
 
-### 🛠️ Languages & Technologies
+### 📈 My GitHub Stats
 
-**Frontend Development**
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=mennaayman20&show_icons=true&theme=gotham&hide_border=true" alt="GitHub Stats" />
+</p>
 
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mennaayman20&layout=compact&theme=gotham&hide_border=true" alt="Top Languages" />
+</p>
 
-
-
-
-
-
-\
-
-
-**Backend Development**
-
-
-
-\
-
-
-**Database & Tools**
-
-
-
-
-\
-
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=mennaayman20&theme=gotham&hide_border=true" alt="GitHub Streak" />
+</p>
 
 ---
 
-### 📊 GitHub Statistics
+<div align="center">
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=mennaayman20&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=mennaayman20\&show_icons=true\&theme=tokyonight\&hide_border=true)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=mennaayman20&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=mennaayman20\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+### ✨ Keep learning, keep building, and keep growing!
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=mennaayman20&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=mennaayman20\&theme=tokyonight\&hide_border=true)" /> \</p>
+**Thanks for visiting my profile! ❤️**
 
----
-
-### 🤝 Let's Connect!
-
-I'm always open to connecting with developers, sharing knowledge, and exploring new opportunities.
-
-\<p align="left">   \<a href="[https://linkedin.com/in/menna-ayman-35459a267](https://linkedin.com/in/menna-ayman-35459a267)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />   \</a>   \<a href="mailto\:mennaayman200004\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
-
-**"Keep learning, keep building, and let your code make an impact."** ✨
+</div>
