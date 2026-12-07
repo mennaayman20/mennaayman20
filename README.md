@@ -123,9 +123,7 @@ I'm a creative problem-solving enthusiast, a continuous learner, and someone who
 
 <br>
 
-<a href="https://www.upply.tech" target="_blank">
-<img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=mennaayman20&repo=Upply&theme=dracula" />
-</a>
+
 
 <div align="center">
 
