@@ -97,29 +97,11 @@ I'm a creative problem-solving enthusiast, a continuous learner, and someone who
 <a href="https://github.com/mennaayman20" target="_blank">
 <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
 </a>&nbsp;&nbsp;&nbsp;
-<a href="https://www.upply.tech" target="_blank">
-<img src="https://img.shields.io/badge/Upply-Explore-6C63FF?style=for-the-badge" alt="Upply">
-</a>
+
 </p>
 
 <hr>
 
-<details>
-<summary>📈 My GitHub Stats</summary>
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=mennaayman20&show_icons=true&theme=gotham&hide_border=true" alt="Mennatullah's GitHub Stats" />
-</p>
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mennaayman20&layout=compact&theme=gotham&hide_border=true" alt="Top Languages" />
-</p>
-
-<p align="center">
-<img src="https://streak-stats.demolab.com?user=mennaayman20&theme=gotham&hide_border=true" alt="GitHub Streak" />
-</p>
-
-</details>
 
 <br>
 
